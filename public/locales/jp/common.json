@@ -23,6 +23,8 @@
     "contextforgeDescription": "Claude Code のコンテキストを小さく保つプラグイン。コンテキスト使用率と CLAUDE.md のトークン推定を表示するステータスライン、指示ファイルが600語を超えると警告するセッション開始フック、さらに削減するための11のスキル（うち6つは Codex と Gemini CLI でも動作）。",
     "kitvcs": "kit-vcs",
     "kitvcsDescription": "オブジェクトストレージ、コミット、ブランチ、CLI設計を探るためにC++で作ったGit風バージョン管理システム。",
+    "hunnulang": "Hunnu Lang",
+    "hunnulangDescription": "英語とモンゴル語キリル文字のキーワードで書ける、式指向の小さなプログラミング言語。Cによるインタプリタとバイトコード VM、RustによるもうひとつのVMと事前（AOT）コンパイラ、クラス・トレイト・列挙型・ジェネリクス・C FFIを備えています。",
     "NomadX": "NomadX",
     "NomadXDescription": "モンゴルのクリエイターのためのフィンテック＆NFTマーケットプレイス。Sod Mongol Groupのエンジニアリングチームの一員としてウェブとモバイルで提供。",
     "skinmarket": "Skinmarket",

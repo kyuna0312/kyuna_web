@@ -23,6 +23,8 @@
     "contextforgeDescription": "Claude Code-ийн context-ийг жижиг байлгах plugin: context-ийн ашиглалт болон CLAUDE.md-ийн token тооцоог харуулах status line, заавар файл 600 үгээс хэтрэхэд анхааруулдаг session-start hook, мөн цааш багасгах 11 skill (зургаа нь Codex, Gemini CLI дээр ч ажиллана).",
     "kitvcs": "kit-vcs",
     "kitvcsDescription": "Объект хадгалалт, commit, branch болон command-line хэрэгслийн дизайныг судлахаар C++ дээр бүтээсэн Git-ээс санаа авсан хувилбарын удирдлагын систем.",
+    "hunnulang": "Hunnu Lang",
+    "hunnulangDescription": "Англи болон монгол кирилл түлхүүр үгтэй, илэрхийлэлд суурилсан жижиг програмчлалын хэл: C дээрх interpreter ба bytecode VM, Rust дээрх хоёр дахь VM ба AOT compiler, мөн class, trait, enum, generic, C FFI-тай.",
     "NomadX": "NomadX",
     "NomadXDescription": "Сод Монгол Группын инженерийн багийн бүрэлдэхүүнд веб болон мобайл дээр хүргэсэн, Монголын уран бүтээлчдэд зориулсан финтек ба NFT marketplace.",
     "skinmarket": "Skinmarket",

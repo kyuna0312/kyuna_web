@@ -23,6 +23,8 @@
     "contextforgeDescription": "A Claude Code plugin that keeps the agent's context small: a status line with a live context bar and CLAUDE.md token estimate, a session-start hook that warns when an instruction file grows past 600 words, and 11 skills for trimming it further — six of them also run on Codex and Gemini CLI.",
     "kitvcs": "kit-vcs",
     "kitvcsDescription": "A Git-inspired version-control system built in C++ to explore object storage, commits, branches, and command-line tool design.",
+    "hunnulang": "Hunnu Lang",
+    "hunnulangDescription": "A small, expression-oriented programming language with English and Mongolian Cyrillic keywords: an interpreter and bytecode VM in C, a second VM and an ahead-of-time compiler in Rust, plus classes, traits, enums, generics and C FFI.",
     "NomadX": "NomadX",
     "NomadXDescription": "A fintech and NFT marketplace for Mongolian creators, delivered across web and mobile as part of the Sod Mongol Group engineering team.",
     "skinmarket": "Skinmarket",
