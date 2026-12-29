@@ -29,15 +29,35 @@ const SEOHead = ({
       <title>{pageTitle}</title>
       <meta key="description" name="description" content={pageDescription} />
       <meta key="author" name="author" content={author} />
-      <meta key="viewport" name="viewport" content="width=device-width, initial-scale=1.0" />
+      <meta
+        key="viewport"
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+      />
 
-      <meta key="application-name" name="application-name" content="霜花 (Shimoka)" />
-      <meta key="apple-title" name="apple-mobile-web-app-title" content="Shimoka" />
-      <meta key="format-detection" name="format-detection" content="telephone=no" />
+      <meta
+        key="application-name"
+        name="application-name"
+        content="霜花 (Shimoka)"
+      />
+      <meta
+        key="apple-title"
+        name="apple-mobile-web-app-title"
+        content="Shimoka"
+      />
+      <meta
+        key="format-detection"
+        name="format-detection"
+        content="telephone=no"
+      />
 
       {/* Open Graph */}
       <meta key="og:title" property="og:title" content={pageTitle} />
-      <meta key="og:description" property="og:description" content={pageDescription} />
+      <meta
+        key="og:description"
+        property="og:description"
+        content={pageDescription}
+      />
       <meta key="og:type" property="og:type" content={type} />
       <meta key="og:url" property="og:url" content={currentUrl} />
       <meta key="og:image" property="og:image" content={`${siteUrl}${image}`} />
@@ -45,11 +65,27 @@ const SEOHead = ({
       <meta key="og:locale" property="og:locale" content={locale.ogLocale} />
 
       {/* Twitter — large card: og.png is a 1200×630 banner (public/images/og.png) */}
-      <meta key="twitter:card" name="twitter:card" content="summary_large_image" />
+      <meta
+        key="twitter:card"
+        name="twitter:card"
+        content="summary_large_image"
+      />
       <meta key="twitter:title" name="twitter:title" content={pageTitle} />
-      <meta key="twitter:description" name="twitter:description" content={pageDescription} />
-      <meta key="twitter:image" name="twitter:image" content={`${siteUrl}${image}`} />
-      <meta key="twitter:creator" name="twitter:creator" content={`@${site.handle}`} />
+      <meta
+        key="twitter:description"
+        name="twitter:description"
+        content={pageDescription}
+      />
+      <meta
+        key="twitter:image"
+        name="twitter:image"
+        content={`${siteUrl}${image}`}
+      />
+      <meta
+        key="twitter:creator"
+        name="twitter:creator"
+        content={`@${site.handle}`}
+      />
 
       {/* Language alternates */}
       {locales.map(l => (
@@ -73,20 +109,28 @@ const SEOHead = ({
       {/* PWA Links */}
       <link key="manifest" rel="manifest" href="/manifest.json" />
       <link key="favicon" rel="icon" href="/favicon.ico" />
-      <link key="apple-icon" rel="apple-touch-icon" href="/apple-touch-icon.png" />
-      <link key="icon-32" rel="icon" type="image/png" sizes="32x32" href="/images/icon.png" />
-      <link key="icon-16" rel="icon" type="image/png" sizes="16x16" href="/images/icon.png" />
-
-      {/* Preconnect to external domains */}
-      <link key="preconnect-fonts" rel="preconnect" href="https://fonts.googleapis.com" />
-      <link key="preconnect-gstatic" rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="true" />
+      <link
+        key="apple-icon"
+        rel="apple-touch-icon"
+        href="/apple-touch-icon.png"
+      />
+      <link
+        key="icon-32"
+        rel="icon"
+        type="image/png"
+        sizes="32x32"
+        href="/images/icon.png"
+      />
+      <link
+        key="icon-16"
+        rel="icon"
+        type="image/png"
+        sizes="16x16"
+        href="/images/icon.png"
+      />
 
       {/* Theme color */}
       <meta key="theme-color" name="theme-color" content="#17131C" />
-
-      {/* Performance hints */}
-      <link key="dns-fonts" rel="dns-prefetch" href="//fonts.googleapis.com" />
-      <link key="dns-gstatic" rel="dns-prefetch" href="//fonts.gstatic.com" />
 
       {/* Structured data */}
       <script
@@ -94,37 +138,37 @@ const SEOHead = ({
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Person",
-            "name": "Kyuna",
-            "alternateName": "Shimoka (霜花)",
-            "url": siteUrl,
-            "sameAs": [site.github, site.twitter, site.instagram],
-            "jobTitle": "Independent Full-Stack Developer",
-            "email": `mailto:${site.email}`,
-            "address": {
-              "@type": "PostalAddress",
-              "addressLocality": "Ulaanbaatar",
-              "addressCountry": "Mongolia"
+            '@context': 'https://schema.org',
+            '@type': 'Person',
+            name: 'Kyuna',
+            alternateName: 'Shimoka (霜花)',
+            url: siteUrl,
+            sameAs: [site.github, site.twitter, site.instagram],
+            jobTitle: 'Independent Full-Stack Developer',
+            email: `mailto:${site.email}`,
+            address: {
+              '@type': 'PostalAddress',
+              addressLocality: 'Ulaanbaatar',
+              addressCountry: 'Mongolia'
             },
-            "knowsAbout": [
-              "TypeScript",
-              "React",
-              "Next.js",
-              "Node.js",
-              "NestJS",
-              "Flutter",
-              "Java",
-              "GraphQL",
-              "Docker",
-              "Kubernetes",
-              "Rust",
-              "C",
-              "C++",
-              "Lua",
-              "Linux",
-              "Neovim",
-              "Developer Tooling"
+            knowsAbout: [
+              'TypeScript',
+              'React',
+              'Next.js',
+              'Node.js',
+              'NestJS',
+              'Flutter',
+              'Java',
+              'GraphQL',
+              'Docker',
+              'Kubernetes',
+              'Rust',
+              'C',
+              'C++',
+              'Lua',
+              'Linux',
+              'Neovim',
+              'Developer Tooling'
             ]
           })
         }}

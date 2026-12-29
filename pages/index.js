@@ -17,14 +17,19 @@ import { useTranslation } from 'next-i18next'
 import { serverSideTranslations } from 'next-i18next/serverSideTranslations'
 import nextI18NextConfig from '../next-i18next.config'
 import { motion } from 'framer-motion'
+import { keyframes } from '@emotion/react'
 import { ShimokaTitle, Eyebrow, CrystalDivider } from '../components/frost'
 
 const MotionBox = motion.create(Box)
 
+// CSS, not Framer: the entrance runs from first paint instead of waiting for
+// hydration, so the hero text counts as painted (LCP) within the first second.
+const riseIn = keyframes`
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+`
 const rise = (delay = 0) => ({
-  initial: { opacity: 0, y: 24 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.7, delay, ease: 'easeOut' }
+  animation: `${riseIn} 0.7s ease-out ${delay}s both`
 })
 
 // Sections render statically — the hero entrance is the page's one animated moment.
@@ -117,17 +122,17 @@ const Home = () => {
           position="relative"
         >
           <VStack spacing={6} textAlign="center">
-            <MotionBox {...rise(0.1)}>
+            <MotionBox sx={rise(0.1)}>
               <Text fontFamily="mono" fontSize="sm" color="rime">
                 {t('home.location')}
               </Text>
             </MotionBox>
 
-            <MotionBox {...rise(0.25)}>
+            <MotionBox sx={rise(0.25)}>
               <ShimokaTitle />
             </MotionBox>
 
-            <MotionBox {...rise(0.4)}>
+            <MotionBox sx={rise(0.4)}>
               <Heading
                 as="p"
                 fontSize={{ base: 'xl', md: '2xl' }}
@@ -143,7 +148,7 @@ const Home = () => {
               </Text>
             </MotionBox>
 
-            <MotionBox {...rise(0.55)}>
+            <MotionBox sx={rise(0.55)}>
               <HStack spacing={4} justify="center" flexWrap="wrap">
                 <Button as={NextLink} href="/projects" variant="frost">
                   {t('home.viewProjects')}
