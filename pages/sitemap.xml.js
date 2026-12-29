@@ -1,5 +1,6 @@
 import { site, locales } from '../lib/site'
 import { sql, ensureSchema } from '../lib/db'
+import { caseStudyKeys } from '../lib/case-studies'
 
 const staticPaths = ['/', '/projects', '/posts', '/contact']
 
@@ -39,7 +40,13 @@ export async function getServerSideProps({ res }) {
     'Cache-Control',
     'public, s-maxage=3600, stale-while-revalidate=86400'
   )
-  res.write(sitemapXml([...staticPaths, ...postPaths]))
+  res.write(
+    sitemapXml([
+      ...staticPaths,
+      ...caseStudyKeys.map(key => `/projects/${key}`),
+      ...postPaths
+    ])
+  )
   res.end()
   return { props: {} }
 }

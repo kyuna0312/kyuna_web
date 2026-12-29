@@ -13,6 +13,8 @@
     "featured": "featured",
     "visit": "visit",
     "source": "source",
+    "caseStudy": "case study",
+    "back": "All projects",
     "dotfiles": "dotfiles",
     "dotfilesDescription": "A multi-platform development environment with automated installation and a shared design language across shells, terminals, editors, Linux, and macOS.",
     "nyanvim": "NyanVim",

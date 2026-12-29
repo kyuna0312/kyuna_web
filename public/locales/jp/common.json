@@ -13,6 +13,8 @@
     "featured": "注目",
     "visit": "見る",
     "source": "ソース",
+    "caseStudy": "ケーススタディ",
+    "back": "すべてのプロジェクト",
     "dotfiles": "dotfiles",
     "dotfilesDescription": "自動インストールと、シェル・ターミナル・エディタ・Linux・macOSを貫く共通のデザイン言語を持つマルチプラットフォーム開発環境。",
     "nyanvim": "NyanVim",

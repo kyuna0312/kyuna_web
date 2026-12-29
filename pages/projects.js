@@ -1,5 +1,6 @@
 import { Container, Text, HStack, Box, Heading, Link } from '@chakra-ui/react'
 import Image from 'next/image'
+import NextLink from 'next/link'
 import { useRouter } from 'next/router'
 import Layout from '../components/layouts/page'
 import { useTranslation } from 'next-i18next'
@@ -15,6 +16,7 @@ import {
 } from '../lib/project-defaults'
 import { sql, ensureSchema } from '../lib/db'
 import { Eyebrow, CrystalDivider, CrystalMark } from '../components/frost'
+import { caseStudies } from '../lib/case-studies'
 
 const MotionBox = motion.create(Box)
 
@@ -29,6 +31,7 @@ const ProjectRow = ({
   github,
   tech,
   featured,
+  caseStudyHref,
   t
 }) => (
   <Box
@@ -76,6 +79,20 @@ const ProjectRow = ({
         {tech}
       </Text>
       <HStack spacing={5}>
+        {caseStudyHref && (
+          <Link
+            as={NextLink}
+            href={caseStudyHref}
+            fontFamily="mono"
+            fontSize="sm"
+            color="bloom"
+            display="inline-flex"
+            alignItems="center"
+            gap={2}
+          >
+            {t('projects.caseStudy')} <IoArrowForward size={13} />
+          </Link>
+        )}
         {url && (
           <Link
             href={url}
@@ -199,7 +216,14 @@ const Projects = ({ rows }) => {
               </Eyebrow>
               <Box borderBottom="1px solid" borderColor="hairline">
                 {items.map(project => (
-                  <ProjectRow key={project.key} {...project} t={t} />
+                  <ProjectRow
+                    key={project.key}
+                    {...project}
+                    caseStudyHref={
+                      caseStudies[project.key] && `/projects/${project.key}`
+                    }
+                    t={t}
+                  />
                 ))}
               </Box>
             </Box>
