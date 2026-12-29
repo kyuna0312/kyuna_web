@@ -34,7 +34,7 @@ const Inline = ({ text }) =>
     )
   )
 
-const Figure = ({ src, alt, ratio = '16 / 9' }) => (
+const Figure = ({ src, alt, ratio = '16 / 9', priority = false }) => (
   <Box
     position="relative"
     aspectRatio={ratio}
@@ -49,6 +49,7 @@ const Figure = ({ src, alt, ratio = '16 / 9' }) => (
       src={src}
       alt={alt}
       fill
+      priority={priority}
       sizes="(max-width: 768px) 100vw, 768px"
       style={{ objectFit: 'cover', objectPosition: 'top' }}
     />
@@ -207,7 +208,7 @@ const CaseStudy = ({ projectKey }) => {
           )}
         </HStack>
 
-        <Figure {...study.hero} />
+        <Figure {...study.hero} priority />
         <CrystalDivider my={{ base: 12, md: 16 }} />
 
         {study.sections.map(section => (

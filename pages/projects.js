@@ -32,6 +32,7 @@ const ProjectRow = ({
   tech,
   featured,
   caseStudyHref,
+  priority,
   t
 }) => (
   <Box
@@ -43,11 +44,11 @@ const ProjectRow = ({
     py={{ base: 8, md: 10 }}
     borderTop="1px solid"
     borderColor="hairline"
-    role="group"
+    data-group
   >
     <Box maxW="56ch">
       <Heading
-        as="h3"
+        as="h2"
         fontSize="2xl"
         mb={3}
         display="flex"
@@ -130,6 +131,7 @@ const ProjectRow = ({
         target={url ? '_blank' : undefined}
         aria-hidden={url ? undefined : 'true'}
         tabIndex={url ? -1 : undefined}
+        aria-label={url ? title : undefined}
         position="relative"
         aspectRatio="16 / 10"
         alignSelf="start"
@@ -160,6 +162,7 @@ const ProjectRow = ({
           src={thumbnail}
           alt=""
           fill
+          priority={priority}
           sizes="(max-width: 768px) 100vw, 300px"
           style={{ objectFit: 'cover', objectPosition: 'top' }}
         />
@@ -222,6 +225,7 @@ const Projects = ({ rows }) => {
                     caseStudyHref={
                       caseStudies[project.key] && `/projects/${project.key}`
                     }
+                    priority={project.key === projects[0]?.key}
                     t={t}
                   />
                 ))}
