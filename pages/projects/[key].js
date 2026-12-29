@@ -34,10 +34,10 @@ const Inline = ({ text }) =>
     )
   )
 
-const Figure = ({ src, alt }) => (
+const Figure = ({ src, alt, ratio = '16 / 9' }) => (
   <Box
     position="relative"
-    aspectRatio="16 / 9"
+    aspectRatio={ratio}
     border="1px solid"
     borderColor="hairline"
     borderRadius="2px"
